@@ -254,6 +254,7 @@ void xpac_uninit(void) {
     rule_free(&g_domains);
     rule_free(&g_allow_ips);
     rule_free(&g_bulks);
+    g_initialized = 0;
     XLOGI("[PAC] 已清空所有规则");
 }
 
